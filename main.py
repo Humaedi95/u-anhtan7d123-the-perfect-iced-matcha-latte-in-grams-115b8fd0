@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MIT
-"""Write a short, balanced iced matcha latte recipe, weighed in grams.
+"""Write a concise, balanced iced matcha latte recipe, weighed in grams.
 
-Ceremonial matcha is whisked separately, then layered over sweetened
+Ceremonial matcha is whisked separately, then gently layered over sweetened
 cold milk and ice so the green layer stays clean until serving.
 """
 
